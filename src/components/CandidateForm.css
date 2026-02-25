@@ -1,0 +1,63 @@
+.candidate-form {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.candidate-form__hint {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.candidate-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.candidate-form__input {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  min-width: 220px;
+}
+
+.candidate-form__input:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 0 2px rgba(100, 108, 255, 0.2);
+}
+
+.candidate-form__btn {
+  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.candidate-form__btn:hover:not(:disabled) {
+  background: #535bf2;
+}
+
+.candidate-form__btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.candidate-form__error {
+  margin-top: 1rem;
+  color: #f87171;
+  font-size: 0.95rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .candidate-form__hint {
+    color: #6b7280;
+  }
+}

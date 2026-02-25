@@ -1,0 +1,59 @@
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.app h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+.app__subtitle {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 0.5rem;
+}
+
+.app__welcome {
+  text-align: center;
+  margin-bottom: 1.75rem;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.app__jobs h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+.app__loading,
+.app__empty,
+.app__error {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.app__error {
+  color: #f87171;
+}
+
+.app__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+@media (prefers-color-scheme: light) {
+  .app__subtitle {
+    color: #6b7280;
+  }
+  .app__welcome {
+    color: #374151;
+  }
+}
